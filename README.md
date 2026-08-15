@@ -30,10 +30,6 @@
 **Computer Programming Diploma** — Seneca Polytechnic, Toronto (2023–2025)
 Coursework: Data Structures & Algorithms, OOP (C++), Web Programming, Software Testing, Software Analysis & Design (UML), UNIX/Linux
 
-## 🌐 Languages
-
-English (fluent) · Nepali (native) · Hindi (fluent) · Japanese (basic)
-
 ## 📫 Reach me
 
 - **Email:** ashish.shrees08@gmail.com
