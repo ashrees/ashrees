@@ -1,6 +1,6 @@
 # Hi, I'm Ashish 👋
 
-Computer Programming graduate from Seneca Polytechnic (Toronto) focused on **full-stack development**. I like reading source code and leaving repositories better than I found them.
+**Software Developer** · Computer Programming graduate, Seneca Polytechnic (Toronto) · 1+ year of professional experience building web applications and RESTful APIs. I like reading source code and leaving repositories better than I found them.
 
 ## 🔐 Open Source Contributions
 
@@ -12,15 +12,29 @@ Computer Programming graduate from Seneca Polytechnic (Toronto) focused on **ful
 | [arichornlover/uYouEnhanced](https://github.com/arichornlover/uYouEnhanced/pull/985) | Authored a README FAQ covering the most re-filed issues | Docs |
 | [nodejs/node](https://github.com/nodejs/node/issues/65280) | Traced a 15-year-old documentation gap to its 2011 changelog origin; fix landed via [#65283](https://github.com/nodejs/node/pull/65283) | Research |
 
-## 🛠️ Projects
+## 💼 Experience
 
-- **[Barahi Shop](https://www.barahishop.com/)** — a pay-on-delivery e-commerce platform I built and security-hardened (Node.js/Express, Stripe, Cloudflare). Hardened CSP/COOP/CORP headers, IDOR-safe order routes, session rotation on login, and rate-limited authentication.
+- **Junior Software Developer** — Hallow Tech Pvt. Ltd., Kathmandu (2021–2022): full-stack features with Node.js/MongoDB in an Agile team; authored API documentation and onboarding guides; resolved 10–15 issues per sprint.
 
-## 🧰 Toolbox
+## 🧰 Technical Skills
 
-`TypeScript` `JavaScript` `Node.js` `Express` `React` `Python` `SQL` `C++` `Git`
+- **Languages:** JavaScript (ES6+), TypeScript, Python, C++, SQL, HTML5, CSS3
+- **Backend:** Node.js, Express.js, RESTful APIs, Microservices, JWT Authentication
+- **Frontend:** React, Next.js, Tailwind CSS, Responsive Design
+- **Databases:** PostgreSQL, Oracle SQL, MongoDB
+- **DevOps & SDLC:** Git, GitHub Actions, Jenkins, Docker, Kubernetes (Minikube), CI/CD, Linux, Jira, Postman, Unit Testing
+- **AI/ML:** LLM API Integration (Claude, Gemini, DeepSeek, Ollama), RAG, AI Agents, Prompt Engineering
+
+## 🎓 Education
+
+**Computer Programming Diploma** — Seneca Polytechnic, Toronto (2023–2025)
+Coursework: Data Structures & Algorithms, OOP (C++), Web Programming, Software Testing, Software Analysis & Design (UML), UNIX/Linux
+
+## 🌐 Languages
+
+English (fluent) · Nepali (native) · Hindi (fluent) · Japanese (basic)
 
 ## 📫 Reach me
 
-- Email: ashish.shrees08@gmail.com
-- GitHub Issues on any repo I'm active in — I answer fast.
+- **Email:** ashish.shrees08@gmail.com
+- **LinkedIn:** [linkedin.com/in/ashish-shrees](https://linkedin.com/in/ashish-shrees)
