@@ -1,6 +1,6 @@
 # Hi, I'm Ashish 👋
 
-Computer Science student at Seneca Polytechnic (Toronto) focused on **web security** and **full-stack development**. I like reading source code, breaking my own apps before anyone else can, and leaving repositories better than I found them.
+Computer Programming graduate from Seneca Polytechnic (Toronto) focused on **full-stack development**. I like reading source code and leaving repositories better than I found them.
 
 ## 🔐 Open Source Contributions
 
@@ -16,16 +16,11 @@ Computer Science student at Seneca Polytechnic (Toronto) focused on **web securi
 
 - **[Barahi Shop](https://www.barahishop.com/)** — a pay-on-delivery e-commerce platform I built and security-hardened (Node.js/Express, Stripe, Cloudflare). Hardened CSP/COOP/CORP headers, IDOR-safe order routes, session rotation on login, and rate-limited authentication.
 
-## 🔬 Security Research
-
-- Conducted **passive security assessments** of two educational institution websites and delivered private responsible-disclosure reports with reproductions and prioritized remediation plans.
-- Built a local **web-exploit lab** demonstrating SQL injection, blind boolean exfiltration, IDOR, and command-injection chains against a self-hosted target — the same primitives used in professional engagements.
-
 ## 🧰 Toolbox
 
-`TypeScript` `JavaScript` `Node.js` `Express` `React` `Python` `SQL` `OWASP Testing` `Tor/Networking` `Git`
+`TypeScript` `JavaScript` `Node.js` `Express` `React` `Python` `SQL` `C++` `Git`
 
 ## 📫 Reach me
 
-- Email: asies.magar@gmail.com
+- Email: ashish.shrees08@gmail.com
 - GitHub Issues on any repo I'm active in — I answer fast.
