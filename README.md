@@ -6,11 +6,11 @@
 
 | Project | Contribution | Type |
 |---|---|---|
-| [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw/pull/9183) | Documented Gemini model-validation behavior & error handling, grounded in implementation source | Docs |
-| [mui/material-ui](https://github.com/mui/material-ui/pull/48968) | Fixed screen-reader row count in the collapsible table demo | Accessibility |
-| [nodejs/nodejs.org](https://github.com/nodejs/nodejs.org/pull/9107) | Implemented Mermaid diagram support for the MDX pipeline (maintainer-requested feature) | Feature |
-| [arichornlover/uYouEnhanced](https://github.com/arichornlover/uYouEnhanced/pull/985) | Authored a README FAQ covering the most re-filed issues | Docs |
-| [nodejs/node](https://github.com/nodejs/node/issues/65280) | Traced a 15-year-old documentation gap to its 2011 changelog origin; fix landed via [#65283](https://github.com/nodejs/node/pull/65283) | Research |
+| [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw/pull/9183) | Documented Gemini model-validation behavior & error handling, grounded in implementation source | Docs | **Merged** ✅ |
+| [mui/material-ui](https://github.com/mui/material-ui/pull/48968) | Fixed screen-reader row count in the collapsible table demo | Accessibility | Open |
+| [nodejs/nodejs.org](https://github.com/nodejs/nodejs.org/pull/9107) | Implemented Mermaid diagram support for the MDX pipeline (maintainer-requested feature) | Feature | Open |
+| [arichornlover/uYouEnhanced](https://github.com/arichornlover/uYouEnhanced/pull/985) | Authored a README FAQ covering the most re-filed issues | Docs | Open |
+| [nodejs/node](https://github.com/nodejs/node/issues/65280) | Traced a 15-year-old documentation gap to its 2011 changelog origin; fix landed via [#65283](https://github.com/nodejs/node/pull/65283) | Research | Landed ✅ |
 
 ## 💼 Experience
 
