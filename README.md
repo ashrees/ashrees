@@ -8,8 +8,7 @@
 |---|---|---|---|
 | [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw/pull/9183) | Documented Gemini model-validation behavior & error handling, grounded in implementation source | Docs | **Merged** ✅ |
 | [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw/pull/9281) | Added regression tests locking exact model-validation messages for Anthropic & NVIDIA endpoint paths | Tests | **Merged** ✅ |
-| [Chromium DevTools](https://chromium-review.googlesource.com/c/devtools/devtools-frontend/+/8263748) | Unit test coverage for TypeScriptUtilities assert helpers (Gerrit CL) | Tests | In review |
-| [mui/material-ui](https://github.com/mui/material-ui/pull/48968) | Fixed screen-reader row count in the collapsible table demo | Accessibility | Open |
+| [Chromium DevTools (Google)](https://chromium-review.googlesource.com/c/devtools/devtools-frontend/+/8263748) | Unit test coverage for TypeScriptUtilities assert helpers (Gerrit CL) | Tests | In review |
 | [arichornlover/uYouEnhanced](https://github.com/arichornlover/uYouEnhanced/pull/985) | Authored a README FAQ covering the most re-filed issues | Docs | Open |
 | [nodejs/node](https://github.com/nodejs/node/issues/65280) | Traced a 15-year-old documentation gap to its 2011 changelog origin; fix landed via [#65283](https://github.com/nodejs/node/pull/65283) | Research | Landed ✅ |
 
