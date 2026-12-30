@@ -2,6 +2,10 @@
 
 **Software Developer** · Computer Programming graduate, Seneca Polytechnic (Toronto) · 1+ year of professional experience building web applications and RESTful APIs. I like reading source code and leaving repositories better than I found them.
 
+## Featured Project
+
+**[LLM Eval Harness](https://github.com/ashrees/llm-eval-harness)**: automated tests for an AI chatbot, built with Python, pytest and GitHub Actions. They showed that a prompt change meant to improve answers made the bot repeat a planted false rule in 4 of 20 runs, against 0 of 20 without it.
+
 ## 🔐 Open Source Contributions
 
 | Project | Contribution | Type | Status |
