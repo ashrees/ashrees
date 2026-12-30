@@ -33,4 +33,4 @@ Coursework: Data Structures & Algorithms, OOP (C++), Web Programming, Software T
 ## 📫 Reach me
 
 - **Email:** ashish.shrees08@gmail.com
-- **LinkedIn:** [linkedin.com/in/ashish-shrees](https://linkedin.com/in/ashishshrees)
+- **LinkedIn:** [linkedin.com/in/ashishshrees](https://linkedin.com/in/ashishshrees)
